@@ -6,7 +6,7 @@ const DEFAULT_PRODUCTS_DATA = {
   "cherie": {
     id: "cherie",
     name: "Chérie L'amour",
-    subtitle: "Chérie L'amour • Berry & Woody Vanilla",
+    subtitle: "Berry & Woody Vanilla",
     badge: "Berry & Woody Vanilla",
     category: "sweet",
     categoryText: "Nhóm: Berry & Woody Vanilla",
@@ -53,7 +53,7 @@ const DEFAULT_PRODUCTS_DATA = {
   "fleur": {
     id: "fleur",
     name: "Fleur L'amour",
-    subtitle: "Fleur L'amour • Peony & White Tea",
+    subtitle: "Peony & White Tea",
     badge: "Fruity Floral / Sweet",
     category: "sweet",
     categoryText: "Nhóm: Fruity Floral / Sweet",
@@ -100,7 +100,7 @@ const DEFAULT_PRODUCTS_DATA = {
   "botanique": {
     id: "botanique",
     name: "L'amour Botanique",
-    subtitle: "L'amour Botanique • Green Tea & Bergamot",
+    subtitle: "Green Tea & Bergamot",
     badge: "Fresh Green / Citrus",
     category: "fresh",
     categoryText: "Nhóm: Fresh Green / Citrus",
@@ -147,7 +147,7 @@ const DEFAULT_PRODUCTS_DATA = {
   "nuit": {
     id: "nuit",
     name: "Nuit L'amour",
-    subtitle: "Nuit L'amour • Warm Wood & Amber",
+    subtitle: "Warm Wood & Amber",
     badge: "Amber Woody / Warm",
     category: "warm",
     categoryText: "Nhóm: Amber Woody / Warm",
@@ -194,7 +194,7 @@ const DEFAULT_PRODUCTS_DATA = {
   "soleil": {
     id: "soleil",
     name: "Soleil L'amour",
-    subtitle: "Soleil L'amour • Laurel & Pink Grapefruit",
+    subtitle: "Laurel & Pink Grapefruit",
     badge: "Citrus Gourmand / Sunny",
     category: "fresh",
     categoryText: "Nhóm: Citrus Gourmand / Sunny",
@@ -241,7 +241,7 @@ const DEFAULT_PRODUCTS_DATA = {
   "poire": {
     id: "poire",
     name: "Poire Givrée",
-    subtitle: "Poire Givrée • Iced Pear & White Freesia",
+    subtitle: "Iced Pear & White Freesia",
     badge: "Iced Pear & Freesia",
     category: "fresh",
     categoryText: "Nhóm: Fruity Floral / Fresh",

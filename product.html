@@ -83,6 +83,98 @@
     }
     .font-engrave-script { font-family: 'Alex Brush', cursive; }
     .font-engrave-classic { font-family: 'Cinzel', serif; letter-spacing: 0.2em; }
+
+    /* Collection Dropdown Navigation */
+    .collection-dropdown-container {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 0;
+    }
+    .collection-dropdown-btn {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      padding: 0.35rem 0;
+      font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: #231F20;
+      transition: color 0.2s ease;
+    }
+    .collection-dropdown-btn:hover,
+    .collection-dropdown-container:hover .collection-dropdown-btn,
+    .collection-dropdown-container.is-open .collection-dropdown-btn {
+      color: #6D2232;
+    }
+    .collection-chevron {
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      color: #7A726E;
+      width: 14px;
+      height: 14px;
+    }
+    .collection-dropdown-container:hover .collection-chevron,
+    .collection-dropdown-container.is-open .collection-chevron {
+      transform: rotate(180deg);
+      color: #6D2232;
+    }
+    .collection-dropdown-menu {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%) translateY(8px);
+      min-width: 180px;
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(234, 226, 215, 0.9);
+      border-radius: 14px;
+      box-shadow: 0 12px 30px -4px rgba(35, 31, 32, 0.12), 0 4px 10px -2px rgba(35, 31, 32, 0.06);
+      padding: 6px 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s cubic-bezier(0.4, 0, 0.2, 1), transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 100;
+    }
+    .collection-dropdown-menu::before {
+      content: '';
+      position: absolute;
+      top: -12px;
+      left: 0;
+      right: 0;
+      height: 12px;
+    }
+    .collection-dropdown-container:hover .collection-dropdown-menu,
+    .collection-dropdown-container.is-open .collection-dropdown-menu,
+    .collection-dropdown-container:focus-within .collection-dropdown-menu {
+      opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: auto !important;
+      transform: translateX(-50%) translateY(0) !important;
+    }
+    .collection-dropdown-item {
+      display: block;
+      padding: 10px 18px;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #2D2D2D;
+      text-decoration: none;
+      transition: background-color 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .collection-dropdown-item:hover {
+      background-color: #FAF8F5;
+      color: #6D2232;
+    }
+    .collection-dropdown-item + .collection-dropdown-item {
+      border-top: 1px solid rgba(234, 226, 215, 0.5);
+    }
   </style>
 </head>
 <body class="bg-[#FAF8F5] text-brand-charcoal font-sans antialiased selection:bg-brand-wine selection:text-white">
@@ -96,12 +188,23 @@
   <!-- 2. STICKY HEADER / NAVIGATION: 2 TẦNG (LUXURY HAUTE PARFUMERIE) -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-brand-sand/70 transition-all duration-300 shadow-xs w-full">
     <!-- TẦNG 1 -->
-    <div class="max-w-[1600px] w-full mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
-      <!-- LEFT -->
-      <div class="flex-1 flex items-center justify-start gap-2 sm:gap-3">
-        <a href="index.html#collection" class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-wine hover:text-brand-wineDark px-3 py-1.5 rounded-full border border-brand-wine/30 hover:bg-brand-cream/60 transition-all">
+    <div class="max-w-[1600px] w-full mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <!-- LEFT: Menu 3 gạch & Kính lúp (Search) + Desktop Quiz / Về BST -->
+      <div class="flex-1 flex items-center justify-start gap-1 sm:gap-2">
+        <!-- Nút Menu 3 gạch (Mobile Hamburger) thay thế nút quay lại -->
+        <button type="button" onclick="toggleMobileNav(true)" class="p-2 text-brand-espresso hover:text-brand-wine transition-colors rounded-lg hover:bg-brand-sand/20 cursor-pointer flex items-center justify-center" title="Mở menu" aria-label="Mở menu điều hướng">
+          <i data-lucide="menu" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+        </button>
+
+        <!-- Icon Kính lúp (Search) chuyển sang bên trái theo yêu cầu -->
+        <a href="index.html#search" class="p-2 text-brand-espresso hover:text-brand-wine transition-colors rounded-full hover:bg-brand-sand/30 flex items-center justify-center" title="Tìm kiếm" aria-label="Tìm kiếm">
+          <i data-lucide="search" class="w-5 h-5"></i>
+        </a>
+
+        <!-- Desktop Only: Về bộ sưu tập & Scent Quiz -->
+        <a href="index.html#collection" class="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold text-brand-wine hover:text-brand-wineDark px-3 py-1.5 rounded-full border border-brand-wine/30 hover:bg-brand-cream/60 transition-all ml-1">
           <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
-          <span class="hidden sm:inline">Về bộ sưu tập</span>
+          <span>Về bộ sưu tập</span>
         </a>
         <a href="index.html#quiz" class="hidden lg:flex items-center gap-2 border border-brand-wine/25 bg-brand-cream/60 hover:bg-brand-wine hover:text-white px-3.5 py-1.5 rounded-full text-xs xl:text-[13px] font-semibold text-brand-wine transition-all shadow-2xs whitespace-nowrap group">
           <i data-lucide="compass" class="w-4 h-4 shrink-0 transition-transform group-hover:rotate-45"></i>
@@ -109,22 +212,19 @@
         </a>
       </div>
 
-      <!-- CENTER: LOGO (Chữ to nổi bật, bỏ chữ Haute Parfumerie) -->
-      <div class="shrink-0 text-center px-2 sm:px-4">
-        <a href="index.html" class="inline-block py-1 hover:opacity-90 transition-opacity">
-          <span class="font-serif text-3xl sm:text-4xl lg:text-[40px] xl:text-[44px] tracking-[0.14em] text-brand-wine font-bold uppercase whitespace-nowrap leading-none block">De L'amour</span>
+      <!-- CENTER: LOGO (Căn giữa tuyệt đối, linh hoạt kích thước theo mobile để không xô lệch) -->
+      <div class="shrink-0 text-center px-1 sm:px-4">
+        <a href="index.html" class="inline-block py-1 hover:opacity-90 transition-opacity" aria-label="De L'amour Trang chủ">
+          <span class="font-serif text-2xl sm:text-3xl lg:text-[40px] xl:text-[44px] tracking-[0.12em] sm:tracking-[0.14em] text-brand-wine font-bold uppercase whitespace-nowrap leading-none block">De L'amour</span>
         </a>
       </div>
 
-      <!-- RIGHT -->
+      <!-- RIGHT: Trái tim (Wishlist) & Giỏ hàng (Cart) - Cân xứng hoàn hảo với 2 icon bên trái -->
       <div class="flex-1 flex items-center justify-end gap-1 sm:gap-2">
-        <a href="index.html#search" class="p-2 text-brand-espresso hover:text-brand-wine transition-colors rounded-full hover:bg-brand-sand/30" title="Tìm kiếm">
-          <i data-lucide="search" class="w-5 h-5"></i>
-        </a>
-        <a href="index.html#wishlist" class="relative p-2 text-brand-espresso hover:text-brand-wine transition-colors rounded-full hover:bg-brand-sand/30" title="Danh sách yêu thích">
+        <a href="index.html#wishlist" class="relative p-2 text-brand-espresso hover:text-brand-wine transition-colors rounded-full hover:bg-brand-sand/30 flex items-center justify-center" title="Danh sách yêu thích" aria-label="Danh sách yêu thích">
           <i data-lucide="heart" class="w-5 h-5"></i>
         </a>
-        <button onclick="toggleCartDrawer(true)" class="relative p-2 text-brand-espresso hover:text-brand-wine transition-colors rounded-full hover:bg-brand-sand/30 group cursor-pointer" title="Xem giỏ hàng">
+        <button type="button" onclick="toggleCartDrawer(true)" class="relative p-2 text-brand-espresso hover:text-brand-wine transition-colors rounded-full hover:bg-brand-sand/30 group cursor-pointer flex items-center justify-center" title="Xem giỏ hàng" aria-label="Xem giỏ hàng">
           <i data-lucide="shopping-bag" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
           <span id="header-cart-badge" class="absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-brand-wine text-white text-[10px] font-bold flex items-center justify-center shadow-sm">0</span>
         </button>
@@ -134,9 +234,25 @@
     <!-- TẦNG 2: CÁC MENU ĐIỀU HƯỚNG CĂN GIỮA (Giãn cách chuẩn, cỡ chữ đồng bộ 14px) -->
     <nav class="hidden lg:flex items-center justify-center border-t border-brand-sand/40 py-2.5 sm:py-3 px-4 bg-white/40">
       <div class="header-nav-tier2 flex items-center justify-center" style="gap: 2.75rem;">
-        <a href="index.html#collection" class="header-nav-link active" style="font-size: 14px;">
-          <span>Bộ sưu tập</span>
-        </a>
+        
+        <!-- DROPDOWN BỘ SƯU TẬP -->
+        <div id="collection-dropdown-container" class="collection-dropdown-container">
+          <button type="button" onclick="toggleCollectionDropdown(event)" class="collection-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            <span>Bộ sưu tập</span>
+            <i data-lucide="chevron-down" class="collection-chevron"></i>
+          </button>
+          
+          <!-- Dropdown Menu Xổ Xuống -->
+          <div class="collection-dropdown-menu">
+            <a href="index.html#collection" class="collection-dropdown-item">
+              Nước hoa
+            </a>
+            <a href="other-products.html" class="collection-dropdown-item">
+              Sản phẩm khác
+            </a>
+          </div>
+        </div>
+
         <a href="index.html#discovery-set" class="header-nav-link discovery-accent" style="font-size: 14px;">
           <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold animate-pulse shrink-0"></i>
           <span>Discovery set</span>
@@ -153,6 +269,68 @@
       </div>
     </nav>
   </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobile-nav-backdrop" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden transition-opacity" onclick="toggleMobileNav(false)"></div>
+  <aside id="mobile-nav" class="fixed top-0 left-0 bottom-0 z-50 w-72 bg-brand-cream border-r border-brand-sand shadow-2xl transform -translate-x-full invisible pointer-events-none transition-all duration-300 ease-in-out flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between pb-5 border-b border-brand-sand">
+        <div>
+          <h2 class="font-serif text-2xl tracking-widest text-brand-wine font-semibold uppercase">De L'amour</h2>
+          <p class="text-[9px] tracking-widest uppercase text-brand-muted font-medium">Paris • Haute Parfumerie</p>
+        </div>
+        <button type="button" onclick="toggleMobileNav(false)" class="p-1.5 text-brand-muted hover:text-brand-wine rounded-full cursor-pointer" title="Đóng menu">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <nav class="mt-5 flex flex-col space-y-2.5 font-serif text-base font-semibold">
+        <a href="index.html" onclick="toggleMobileNav(false)" class="text-brand-charcoal hover:text-brand-wine py-2 border-b border-brand-sand/40 flex items-center justify-between">
+          <span>Trang chủ</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </a>
+        <!-- ACCORDION: BỘ SƯU TẬP -->
+        <div class="border-b border-brand-sand/40 py-1">
+          <button type="button" onclick="toggleMobileCollectionSubmenu()" class="w-full text-brand-charcoal hover:text-brand-wine py-2 flex items-center justify-between font-serif text-base font-semibold cursor-pointer">
+            <span>Bộ sưu tập</span>
+            <i id="mobile-collection-chevron" data-lucide="chevron-down" class="w-4 h-4 text-brand-muted transition-transform duration-200"></i>
+          </button>
+          <div id="mobile-collection-submenu" class="hidden flex-col pl-4 pb-2 space-y-2 text-sm font-sans font-medium text-brand-charcoal">
+            <a href="index.html#collection" onclick="toggleMobileNav(false)" class="py-1.5 hover:text-brand-wine block">
+              Nước hoa
+            </a>
+            <a href="other-products.html" onclick="toggleMobileNav(false)" class="py-1.5 hover:text-brand-wine block">
+              Sản phẩm khác
+            </a>
+          </div>
+        </div>
+        <a href="index.html#discovery-set" onclick="toggleMobileNav(false)" class="text-brand-wine font-semibold py-2 border-b border-brand-sand/40 flex items-center justify-between">
+          <span class="flex items-center gap-1.5"><i data-lucide="sparkles" class="w-4 h-4 text-brand-gold animate-pulse"></i> Discovery set (89k)</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </a>
+        <a href="story.html" onclick="toggleMobileNav(false)" class="text-brand-charcoal hover:text-brand-wine py-2 border-b border-brand-sand/40 flex items-center justify-between">
+          <span>Câu chuyện thương hiệu</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </a>
+        <a href="index.html#quiz" onclick="toggleMobileNav(false)" class="text-brand-wine hover:text-brand-wineLight py-2 border-b border-brand-sand/40 flex items-center justify-between">
+          <span class="flex items-center gap-2"><i data-lucide="compass" class="w-4 h-4 text-brand-wine"></i> Scent Quiz (Tìm mùi hương)</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-wine"></i>
+        </a>
+        <a href="index.html#journal" onclick="toggleMobileNav(false)" class="text-brand-charcoal hover:text-brand-wine py-2 border-b border-brand-sand/40 flex items-center justify-between">
+          <span>Nhật ký hương</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </a>
+        <a href="index.html#contact" onclick="toggleMobileNav(false)" class="text-brand-charcoal hover:text-brand-wine py-2 border-b border-brand-sand/40 flex items-center justify-between">
+          <span>Liên hệ & Cửa hàng</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-4 border-t border-brand-sand">
+      <p class="text-[11px] text-center text-brand-muted">Hotline/Zalo: 0912 345 678 (8:00 - 22:00)</p>
+    </div>
+  </aside>
 
   <!-- 3. MAIN PRODUCT DETAIL PAGE CONTENT -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-12">
@@ -174,9 +352,9 @@
       
       <!-- ================= LEFT COLUMN: CAROUSEL 5 ẢNH ================= -->
       <div class="lg:col-span-6 lg:sticky lg:top-28">
-        <!-- Main Large Image Container -->
-        <div class="relative bg-white rounded-2xl overflow-hidden border border-brand-sand/80 shadow-md aspect-square sm:aspect-[4/5] flex items-center justify-center group select-none">
-          <img id="main-product-img" src="cherie-lamour.webp" alt="Ảnh chi tiết sản phẩm" class="w-full h-full object-cover transition-all duration-300 cursor-zoom-in" onclick="openLightbox()">
+        <!-- Main Large Image Container: Tỉ lệ 3:4 chuẩn (896x1200) vừa khít khung hình, không bị crop và không bị viền trắng 2 bên -->
+        <div class="relative bg-white rounded-2xl overflow-hidden border border-brand-sand/80 shadow-md aspect-[3/4] flex items-center justify-center group select-none w-full" style="aspect-ratio: 896 / 1200;">
+          <img id="main-product-img" src="cherie-1.webp" alt="Ảnh chi tiết sản phẩm" class="w-full h-full object-cover transition-all duration-300 cursor-zoom-in" onclick="openLightbox()">
 
           <!-- Tag Khuyến Mãi / Tình Trạng -->
           <div class="absolute top-3 left-3 flex flex-col gap-1.5 z-10">
@@ -224,11 +402,10 @@
       <!-- ================= RIGHT COLUMN: BUY BOX & 3 ACCORDIONS ================= -->
       <div class="lg:col-span-6 space-y-6">
         
-        <!-- Header Info (Brand, Title, Rating, Price) -->
+        <!-- Header Info (Title, Rating, Price) -->
         <div class="border-b border-brand-sand/70 pb-5">
-          <span class="text-[11px] font-bold tracking-[0.25em] text-brand-wine uppercase block mb-1">DE L'AMOUR PARIS • PARFUM DE LUXE</span>
-          <h1 id="product-name" class="font-serif text-2xl sm:text-4xl text-brand-espresso font-semibold tracking-tight">Chérie L'amour</h1>
-          <p id="product-subtitle" class="text-xs sm:text-sm text-brand-muted mt-1.5 font-medium">Chérie L'amour • Berry &amp; Woody Vanilla</p>
+          <h1 id="product-name" class="font-serif text-3xl sm:text-4xl lg:text-5xl text-brand-espresso font-bold tracking-tight">Chérie L'amour</h1>
+          <p id="product-subtitle" class="hidden"></p>
 
           <!-- Rating & Sold Count -->
           <div class="flex items-center gap-3 mt-2.5 text-xs">
@@ -266,28 +443,28 @@
             <span id="selected-size-label" class="text-brand-muted font-medium">Signature 50ml (Bản biểu tượng)</span>
           </div>
           
-          <div class="grid grid-cols-2 gap-3" id="size-selector-container">
+          <div class="grid grid-cols-2 gap-3 sm:gap-4" id="size-selector-container">
             <!-- Option 10ml -->
-            <button type="button" onclick="selectPDPSize('10ml')" id="btn-size-10" class="p-3 sm:p-3.5 rounded-xl border border-brand-sand bg-white text-left transition-all hover:border-brand-wine flex flex-col justify-between group cursor-pointer">
+            <button type="button" onclick="selectPDPSize('10ml')" id="btn-size-10" class="p-3.5 sm:p-4 rounded-xl border border-brand-sand bg-white text-left transition-all hover:border-brand-wine flex flex-col justify-between group cursor-pointer">
               <div class="flex items-center justify-between">
-                <span class="font-serif font-bold text-sm text-brand-espresso group-hover:text-brand-wine">Pocket 10ml</span>
-                <span class="text-[10px] text-brand-muted uppercase font-semibold">Tiện lợi</span>
+                <span class="font-serif font-bold text-base sm:text-lg text-brand-espresso group-hover:text-brand-wine">Pocket 10ml</span>
+                <span class="text-[11px] text-brand-muted uppercase font-semibold">Tiện lợi</span>
               </div>
-              <div class="mt-1 flex items-baseline gap-1.5">
-                <span id="btn-size-10-price" class="text-xs font-bold text-brand-wine">179.000đ</span>
-                <span id="btn-size-10-orig" class="text-[10px] text-brand-muted line-through">249.000đ</span>
+              <div class="mt-1.5 flex items-baseline gap-2">
+                <span id="btn-size-10-price" class="text-sm sm:text-base font-bold text-brand-wine">179.000đ</span>
+                <span id="btn-size-10-orig" class="text-xs text-brand-muted line-through">249.000đ</span>
               </div>
             </button>
 
             <!-- Option 50ml -->
-            <button type="button" onclick="selectPDPSize('50ml')" id="btn-size-50" class="p-3 sm:p-3.5 rounded-xl border-2 border-brand-wine bg-brand-cream/60 text-left transition-all flex flex-col justify-between shadow-xs cursor-pointer">
+            <button type="button" onclick="selectPDPSize('50ml')" id="btn-size-50" class="p-3.5 sm:p-4 rounded-xl border-2 border-brand-wine bg-brand-cream/60 text-left transition-all flex flex-col justify-between shadow-xs cursor-pointer">
               <div class="flex items-center justify-between">
-                <span class="font-serif font-bold text-sm text-brand-wine">Signature 50ml</span>
-                <span class="text-[10px] bg-brand-wine text-white px-1.5 py-0.2 rounded font-semibold">Ưa chuộng</span>
+                <span class="font-serif font-bold text-base sm:text-lg text-brand-wine">Signature 50ml</span>
+                <span class="text-[11px] bg-brand-wine text-white px-2 py-0.5 rounded font-semibold">Ưa chuộng</span>
               </div>
-              <div class="mt-1 flex items-baseline gap-1.5">
-                <span id="btn-size-50-price" class="text-xs font-bold text-brand-wine">679.000đ</span>
-                <span id="btn-size-50-orig" class="text-[10px] text-brand-muted line-through">799.000đ</span>
+              <div class="mt-1.5 flex items-baseline gap-2">
+                <span id="btn-size-50-price" class="text-sm sm:text-base font-bold text-brand-wine">679.000đ</span>
+                <span id="btn-size-50-orig" class="text-xs text-brand-muted line-through">799.000đ</span>
               </div>
             </button>
           </div>
@@ -313,12 +490,6 @@
               <span>Thêm Vào Giỏ Hàng</span>
             </button>
           </div>
-
-          <!-- Instant Buy Button -->
-          <button type="button" onclick="handleAddToCartPDP(true)" class="w-full py-3 px-6 rounded-xl border-2 border-brand-espresso hover:bg-brand-espresso hover:text-white text-brand-espresso font-bold text-xs tracking-wider uppercase transition-all shadow-xs flex items-center justify-center gap-2 cursor-pointer">
-            <i data-lucide="zap" class="w-4 h-4 text-brand-gold"></i>
-            <span>Mua Ngay • Thanh Toán Khi Nhận Hàng (COD)</span>
-          </button>
         </div>
 
         <!-- Quick Trust Signals (Chính sách cam kết nhanh) -->
@@ -764,7 +935,8 @@
 
       // Header info
       document.getElementById('product-name').innerText = pData.name;
-      document.getElementById('product-subtitle').innerText = pData.subtitle;
+      const cleanSubtitle = pData.subtitle ? pData.subtitle.replace(/^.*?•\s*/, '').trim() : (pData.badge || '');
+      document.getElementById('product-subtitle').innerText = cleanSubtitle;
       document.getElementById('pdp-badge').innerText = pData.badge || pData.categoryText;
       document.getElementById('product-quote').innerText = pData.quote;
 
@@ -860,11 +1032,11 @@
       const btn50 = document.getElementById('btn-size-50');
 
       if (is50) {
-        btn50.className = "p-3 sm:p-3.5 rounded-xl border-2 border-brand-wine bg-brand-cream/60 text-left transition-all flex flex-col justify-between shadow-xs cursor-pointer";
-        btn10.className = "p-3 sm:p-3.5 rounded-xl border border-brand-sand bg-white text-left transition-all hover:border-brand-wine flex flex-col justify-between group cursor-pointer";
+        btn50.className = "p-3.5 sm:p-4 rounded-xl border-2 border-brand-wine bg-brand-cream/60 text-left transition-all flex flex-col justify-between shadow-xs cursor-pointer";
+        btn10.className = "p-3.5 sm:p-4 rounded-xl border border-brand-sand bg-white text-left transition-all hover:border-brand-wine flex flex-col justify-between group cursor-pointer";
       } else {
-        btn10.className = "p-3 sm:p-3.5 rounded-xl border-2 border-brand-wine bg-brand-cream/60 text-left transition-all flex flex-col justify-between shadow-xs cursor-pointer";
-        btn50.className = "p-3 sm:p-3.5 rounded-xl border border-brand-sand bg-white text-left transition-all hover:border-brand-wine flex flex-col justify-between group cursor-pointer";
+        btn10.className = "p-3.5 sm:p-4 rounded-xl border-2 border-brand-wine bg-brand-cream/60 text-left transition-all flex flex-col justify-between shadow-xs cursor-pointer";
+        btn50.className = "p-3.5 sm:p-4 rounded-xl border border-brand-sand bg-white text-left transition-all hover:border-brand-wine flex flex-col justify-between group cursor-pointer";
       }
 
       // Giá trên nút
@@ -882,7 +1054,7 @@
       ];
 
       container.innerHTML = images.map((img, idx) => `
-        <button type="button" onclick="switchMainImage(${idx})" id="pdp-thumb-${idx}" class="relative aspect-square rounded-xl overflow-hidden border-2 ${idx === 0 ? 'border-brand-wine ring-2 ring-brand-wine/20' : 'border-brand-sand/70 opacity-70'} hover:opacity-100 transition-all cursor-pointer">
+        <button type="button" onclick="switchMainImage(${idx})" id="pdp-thumb-${idx}" class="relative aspect-[3/4] rounded-xl overflow-hidden border-2 ${idx === 0 ? 'border-brand-wine ring-2 ring-brand-wine/20' : 'border-brand-sand/70 opacity-70'} hover:opacity-100 transition-all cursor-pointer" style="aspect-ratio: 896 / 1200;">
           <img src="${img.src}" alt="${img.label}" class="w-full h-full object-cover">
         </button>
       `).join('');
@@ -1109,14 +1281,13 @@
                 <span class="absolute top-2.5 left-2.5 bg-white/95 backdrop-blur text-brand-wine text-[9px] sm:text-[10px] font-bold px-2.5 py-1 rounded-full shadow-xs border border-brand-sand/60 tracking-wider uppercase inline-flex items-center">${item.badge || item.categoryText || 'Haute Parfumerie'}</span>
                 <span class="absolute bottom-2.5 right-2.5 bg-black/60 text-white text-[9px] sm:text-[10px] px-2 py-0.5 rounded-full backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">Khám phá →</span>
               </div>
-              <div class="h-12 sm:h-14 flex items-center justify-between gap-2">
-                <h4 class="font-serif text-base sm:text-lg lg:text-xl font-bold text-brand-espresso group-hover:text-brand-wine transition-colors line-clamp-1 leading-snug">${item.name}</h4>
+              <div class="pt-1 pb-2.5 flex items-center justify-between gap-2 min-h-[44px]">
+                <h4 class="font-serif text-lg sm:text-xl lg:text-2xl font-bold text-brand-espresso group-hover:text-brand-wine transition-colors line-clamp-1 leading-snug">${item.name}</h4>
               </div>
-              <p class="h-9 sm:h-10 text-[11px] sm:text-xs text-brand-muted mt-1 leading-relaxed line-clamp-2">${item.subtitle || (item.topNotes ? item.topNotes : item.badge)}</p>
             </div>
             <div class="mt-auto pt-3 sm:pt-4 border-t border-brand-sand/60 flex items-center justify-between">
               <span class="text-sm sm:text-base font-bold text-brand-wine">${formatCurrency(item.price50ml)}</span>
-              <span class="inline-flex items-center gap-1 text-[11px] sm:text-xs text-brand-muted group-hover:text-brand-wine font-semibold transition-colors">Chi tiết <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i></span>
+              <span class="inline-flex items-center gap-1 text-xs sm:text-[13px] text-brand-muted group-hover:text-brand-wine font-semibold transition-colors">Chi tiết <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i></span>
             </div>
           </a>
         `;
@@ -1325,6 +1496,68 @@
         }, 300);
       }
     }
+
+    // Toggle Mobile Navigation Drawer
+    function toggleMobileNav(show) {
+      const backdrop = document.getElementById('mobile-nav-backdrop');
+      const nav = document.getElementById('mobile-nav');
+      if (!nav) return;
+      const isCurrentlyOpen = !nav.classList.contains('-translate-x-full');
+      const shouldOpen = show !== undefined ? show : !isCurrentlyOpen;
+      if (shouldOpen) {
+        if (backdrop) backdrop.classList.remove('hidden');
+        nav.classList.remove('invisible', 'pointer-events-none');
+        void nav.offsetWidth;
+        nav.classList.remove('-translate-x-full');
+        if (window.lucide) lucide.createIcons();
+      } else {
+        nav.classList.add('-translate-x-full');
+        if (backdrop) backdrop.classList.add('hidden');
+        setTimeout(() => {
+          if (nav.classList.contains('-translate-x-full')) {
+            nav.classList.add('invisible', 'pointer-events-none');
+          }
+        }, 300);
+      }
+    }
+    window.toggleMobileNav = toggleMobileNav;
+
+    function toggleMobileCollectionSubmenu() {
+      const submenu = document.getElementById('mobile-collection-submenu');
+      const chevron = document.getElementById('mobile-collection-chevron');
+      if (!submenu) return;
+      const isHidden = submenu.classList.contains('hidden');
+      if (isHidden) {
+        submenu.classList.remove('hidden');
+        submenu.classList.add('flex');
+        if (chevron) chevron.classList.add('rotate-180');
+      } else {
+        submenu.classList.add('hidden');
+        submenu.classList.remove('flex');
+        if (chevron) chevron.classList.remove('rotate-180');
+      }
+    }
+    window.toggleMobileCollectionSubmenu = toggleMobileCollectionSubmenu;
+
+    // DESKTOP COLLECTION DROPDOWN
+    function toggleCollectionDropdown(e) {
+      if (e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+      const container = document.getElementById('collection-dropdown-container');
+      if (container) {
+        container.classList.toggle('is-open');
+      }
+    }
+    window.toggleCollectionDropdown = toggleCollectionDropdown;
+
+    document.addEventListener('click', (e) => {
+      const container = document.getElementById('collection-dropdown-container');
+      if (container && !container.contains(e.target)) {
+        container.classList.remove('is-open');
+      }
+    });
 
     function checkoutFromDrawer() {
       // Chuyển về index.html và tự mở checkout drawer

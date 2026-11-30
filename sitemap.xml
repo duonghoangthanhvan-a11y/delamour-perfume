@@ -54,6 +54,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://delamour-perfume.vercel.app/other-products.html</loc>
+    <lastmod>2026-11-29T12:00:00+07:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://delamour-perfume.vercel.app/pocket-duo.webp</image:loc>
+      <image:title>Pocket Duo Set 2 chai 10ml tự chọn - De L'amour Paris</image:title>
+      <image:caption>Bộ đôi nước hoa bỏ túi 10ml tự chọn mùi hương tùy biến theo phong cách sống.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://delamour-perfume.vercel.app/giftingbox.webp</image:loc>
+      <image:title>L'amour Gifting Box Hộp Quà Thượng Hạng - De L'amour Paris</image:title>
+      <image:caption>Hộp quà cao cấp gồm chai 50ml tự chọn, kem dưỡng tay và hũ sáp thơm phòng.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://delamour-perfume.vercel.app/product.html?id=cherie</loc>
     <lastmod>2026-11-20T12:00:00+07:00</lastmod>
     <changefreq>weekly</changefreq>
