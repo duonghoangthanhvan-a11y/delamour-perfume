@@ -1,5 +1,5 @@
 /**
- * DE L'AMOUR PARIS - PRODUCTS DATABASE & SYNC MODULE
+ * DE L'AMOUR PERFUME - PRODUCTS DATABASE & SYNC MODULE
  * Tự động đồng bộ giữa index.html, product.html và admin.html
  */
 const DEFAULT_PRODUCTS_DATA = {

@@ -11,39 +11,107 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sản Phẩm Khác & Set Quà Tặng | De L'amour — Parisian Haute Parfumerie</title>
+  <title>Sản Phẩm Khác & Set Quà Tặng | De L'amour Perfume — Parisian Haute Parfumerie</title>
 
   <!-- SEO & Social Meta Tags -->
-  <meta name="description" content="Khám phá các sản phẩm khác và bộ quà tặng độc quyền của De L'amour Paris: Set Pocket Duo 2 chai 10ml mix & match và L'amour Gifting Box thượng hạng.">
+  <meta name="description" content="Khám phá các sản phẩm khác và bộ quà tặng độc quyền của De L'amour Perfume: Set Pocket Duo 2 chai 10ml mix & match và L'amour Gifting Box thượng hạng.">
   <meta name="keywords" content="pocket duo de lamour, gifting box de lamour, set quà tặng nước hoa, nước hoa bỏ túi 10ml, combo nước hoa pháp, quà tặng sinh nhật de lamour">
-  <meta name="author" content="De L'amour Paris">
+  <meta name="author" content="De L'amour Perfume">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://delamour-perfume.vercel.app/other-products.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="/favicon.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/favicon.jpg">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://delamour-perfume.vercel.app/other-products.html">
-  <meta property="og:site_name" content="De L'amour Paris">
-  <meta property="og:title" content="Sản Phẩm Khác & Set Quà Tặng | De L'amour Paris">
+  <meta property="og:site_name" content="De L'amour Perfume">
+  <meta property="og:title" content="Sản Phẩm Khác & Set Quà Tặng | De L'amour Perfume">
   <meta property="og:description" content="Trải nghiệm Set 2 chai bỏ túi Pocket Duo 10ml linh hoạt và Hộp quà Gifting Box sang trọng chế tác từ Grasse Pháp.">
   <meta property="og:image" content="https://delamour-perfume.vercel.app/giftingbox.webp">
   <meta property="og:locale" content="vi_VN">
 
-  <!-- Schema.org JSON-LD Breadcrumb & ItemList -->
+  <!-- Schema.org JSON-LD Breadcrumb & CollectionPage + Products -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://delamour-perfume.vercel.app/#organization",
+        "name": "De L'amour Perfume",
+        "url": "https://delamour-perfume.vercel.app/",
+        "logo": "https://delamour-perfume.vercel.app/favicon.jpg",
+        "foundingDate": "2026",
+        "telephone": "+84-912-345-678",
+        "email": "contact@delamour.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "VN",
+          "addressLocality": "Thành phố Hồ Chí Minh",
+          "addressRegion": "Thành phố Hồ Chí Minh",
+          "streetAddress": "Digital Flagship Store"
+        }
+      },
+      {
         "@type": "CollectionPage",
         "@id": "https://delamour-perfume.vercel.app/other-products.html#webpage",
         "url": "https://delamour-perfume.vercel.app/other-products.html",
-        "name": "Sản Phẩm Khác & Set Quà Tặng De L'amour",
-        "description": "Các dòng sản phẩm phụ kiện, set nước hoa bỏ túi Pocket Duo và hộp quà thượng hạng L'amour Gifting Box.",
+        "name": "Sản Phẩm Khác & Set Quà Tặng De L'amour Perfume",
+        "description": "Các dòng sản phẩm phụ kiện, set nước hoa bỏ túi Pocket Duo (299.000đ) và hộp quà thượng hạng L'amour Gifting Box (899.000đ – 1.099.000đ).",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://delamour-perfume.vercel.app/#website",
-          "name": "De L'amour Digital Flagship Store"
+          "name": "De L'amour Perfume — Digital Flagship Store"
+        }
+      },
+      {
+        "@type": "Product",
+        "@id": "https://delamour-perfume.vercel.app/other-products.html#pocket-duo",
+        "name": "Pocket Duo (Set 2 chai 10ml tự chọn)",
+        "image": "https://delamour-perfume.vercel.app/pocket-duo.webp",
+        "description": "Tự do chọn 2 chai nước hoa 10ml bất kỳ từ 6 mùi Signature của De L'amour Perfume. Đổi trả trong 7 ngày (không áp dụng đổi trả với đơn có gói quà hoặc khắc laser).",
+        "brand": {
+          "@type": "Brand",
+          "name": "De L'amour Perfume"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://delamour-perfume.vercel.app/other-products",
+          "priceCurrency": "VND",
+          "price": "299000",
+          "priceValidUntil": "2027-12-31",
+          "itemCondition": "https://schema.org/NewCondition",
+          "availability": "https://schema.org/InStock",
+          "seller": {
+            "@id": "https://delamour-perfume.vercel.app/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Product",
+        "@id": "https://delamour-perfume.vercel.app/other-products.html#gifting-box",
+        "name": "L'amour Gifting Box (Hộp Quà Thượng Hạng)",
+        "image": "https://delamour-perfume.vercel.app/giftingbox.webp",
+        "description": "Trọn bộ quà tặng gồm 1 chai Signature 50ml tự chọn trong 6 mùi + Kem dưỡng tay hương nước hoa + Hũ sáp thơm phòng + Hộp quà ép kim vàng & Thiệp viết tay. Đơn hàng gói quà thanh toán trước và không hỗ trợ đổi trả.",
+        "brand": {
+          "@type": "Brand",
+          "name": "De L'amour Perfume"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "url": "https://delamour-perfume.vercel.app/other-products",
+          "priceCurrency": "VND",
+          "lowPrice": "899000",
+          "highPrice": "1099000",
+          "offerCount": "6",
+          "availability": "https://schema.org/InStock",
+          "seller": {
+            "@id": "https://delamour-perfume.vercel.app/#organization"
+          }
         }
       },
       {
@@ -310,26 +378,21 @@
   <div id="mobile-nav-backdrop" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden transition-opacity" onclick="toggleMobileNav(false)"></div>
   <aside id="mobile-nav" class="fixed top-0 left-0 bottom-0 z-50 w-72 bg-brand-cream border-r border-brand-sand shadow-2xl transform -translate-x-full invisible pointer-events-none transition-all duration-300 ease-in-out flex flex-col justify-between p-6">
     <div>
-      <div class="flex items-center justify-between pb-6 border-b border-brand-sand">
+      <div class="flex items-center justify-between pb-5 border-b border-brand-sand">
         <div>
           <h2 class="font-serif text-2xl tracking-widest text-brand-wine font-semibold uppercase">De L'amour</h2>
-          <p class="text-[9px] tracking-widest uppercase text-brand-muted font-medium">Paris • Haute Parfumerie</p>
+          <p class="text-[9px] tracking-widest uppercase text-brand-muted font-medium">De L'amour Perfume • Est. 2026</p>
         </div>
-        <button onclick="toggleMobileNav(false)" class="p-1.5 text-brand-muted hover:text-brand-wine rounded-full" title="Đóng menu">
+        <button onclick="toggleMobileNav(false)" class="p-1.5 text-brand-muted hover:text-brand-wine rounded-full cursor-pointer" title="Đóng menu">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
 
-      <nav class="mt-6 flex flex-col space-y-3 font-serif text-base font-semibold">
-        <a href="index.html#account" onclick="toggleMobileNav(false)" class="text-left text-brand-wine font-semibold py-2 border-b border-brand-sand/40 flex items-center justify-between">
-          <span class="flex items-center gap-2"><i data-lucide="user" class="w-4 h-4 text-brand-wine"></i> Đăng nhập / Tài khoản</span>
-          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-wine"></i>
+      <nav class="mt-5 flex flex-col space-y-2.5 font-serif text-base font-semibold">
+        <a href="index.html" onclick="toggleMobileNav(false)" class="text-brand-charcoal hover:text-brand-wine py-2 border-b border-brand-sand/40 flex items-center justify-between">
+          <span>Trang chủ</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
         </a>
-        <a href="index.html#quiz" onclick="toggleMobileNav(false)" class="text-left text-brand-wine hover:text-brand-wineLight py-2 border-b border-brand-sand/40 flex items-center justify-between w-full cursor-pointer">
-          <span class="flex items-center gap-2"><i data-lucide="compass" class="w-4 h-4 text-brand-wine"></i> Scent Quiz (Tìm mùi hương)</span>
-          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-wine"></i>
-        </a>
-
         <!-- ACCORDION: BỘ SƯU TẬP -->
         <div class="border-b border-brand-sand/40 py-1">
           <button type="button" onclick="toggleMobileCollectionSubmenu()" class="w-full text-brand-charcoal hover:text-brand-wine py-2 flex items-center justify-between font-serif text-base font-semibold cursor-pointer">
@@ -345,9 +408,8 @@
             </a>
           </div>
         </div>
-
         <a href="index.html#discovery-set" onclick="toggleMobileNav(false)" class="text-brand-wine font-semibold py-2 border-b border-brand-sand/40 flex items-center justify-between">
-          <span class="flex items-center gap-1.5"><i data-lucide="sparkles" class="w-4 h-4 text-brand-gold animate-pulse"></i> Discovery set</span>
+          <span>Discovery set (89k)</span>
           <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
         </a>
         <a href="story.html" onclick="toggleMobileNav(false)" class="text-brand-charcoal hover:text-brand-wine py-2 border-b border-brand-sand/40 flex items-center justify-between">
@@ -359,14 +421,18 @@
           <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
         </a>
         <a href="index.html#contact" onclick="toggleMobileNav(false)" class="text-brand-charcoal hover:text-brand-wine py-2 border-b border-brand-sand/40 flex items-center justify-between">
-          <span>Liên hệ</span>
+          <span>Liên hệ & Cửa hàng</span>
           <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
         </a>
       </nav>
     </div>
 
-    <div class="pt-4 border-t border-brand-sand">
-      <p class="text-[11px] text-center text-brand-muted">Hotline/Zalo: 0912 345 678 (8:00 - 22:00)</p>
+    <div class="pt-5 border-t border-brand-sand space-y-2.5">
+      <a href="index.html#discovery-set" class="w-full py-2.5 bg-brand-gold text-brand-espresso font-bold rounded-full text-center text-xs tracking-wider uppercase block">
+        Thử Bộ Mẫu 89k
+      </a>
+      <p class="text-[10px] text-center text-brand-muted">Hotline: 0912 345 678 &bull; TP. Hồ Chí Minh</p>
+      <p class="text-[10px] text-center text-brand-muted">De L'amour Perfume &copy; 2026</p>
     </div>
   </aside>
 
@@ -418,7 +484,7 @@
               Pocket Duo (Set 2 chai 10ml)
             </h2>
             <p class="text-xs sm:text-[13px] text-brand-muted mt-2 leading-relaxed">
-              Tự do chọn 2 mùi hương bất kỳ từ 5 nốt hương Signature mang theo túi xách hằng ngày. Thiết kế bỏ túi nhỏ gọn, vòi phun sương siêu mịn, lưu hương 7 – 9 tiếng.
+              Tự do chọn 2 mùi hương bất kỳ từ 6 nốt hương Signature mang theo túi xách hằng ngày. Thiết kế bỏ túi nhỏ gọn, vòi phun sương siêu mịn, lưu hương 7 – 9 tiếng.
             </p>
           </div>
 
@@ -510,8 +576,8 @@
         </div>
         <div class="space-y-1.5 p-2">
           <i data-lucide="shield-check" class="w-6 h-6 mx-auto text-brand-gold"></i>
-          <h4 class="font-serif text-sm font-semibold text-brand-espresso">Đổi Trả Dịu Nhẹ</h4>
-          <p class="text-xs text-brand-muted">Bảo hành 15 ngày an tâm trải nghiệm</p>
+          <h4 class="font-serif text-sm font-semibold text-brand-espresso">Đổi Trả 7 Ngày</h4>
+          <p class="text-xs text-brand-muted">Đổi trả 7 ngày (không áp dụng gói quà &amp; khắc laser)</p>
         </div>
       </div>
     </div>
@@ -555,8 +621,8 @@
           <ul class="space-y-2 text-xs text-brand-sand/70">
             <li><a href="index.html#featured-product" class="hover:text-white transition-colors">Dịch vụ khắc tên Live Preview</a></li>
             <li><a href="index.html#featured-product" class="hover:text-white transition-colors">Gói quà thắt nơ &amp; Thiệp viết tay</a></li>
-            <li><a href="index.html" class="hover:text-white transition-colors">Chính sách Voucher hoàn tiền 15 ngày</a></li>
-            <li><a href="index.html" class="hover:text-white transition-colors">Chính sách đổi trả dịu nhẹ da</a></li>
+            <li><a href="index.html#voucher-cashback-policy" class="hover:text-white transition-colors">Chính sách Voucher hoàn tiền 15 ngày</a></li>
+            <li><a href="index.html#policy-skin-return" class="hover:text-white transition-colors">Chính sách đổi trả 7 ngày</a></li>
           </ul>
         </div>
 
@@ -564,16 +630,16 @@
         <div>
           <h4 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Liên hệ</h4>
           <ul class="space-y-2 text-xs text-brand-sand/70">
+            <li>De L'amour Perfume — Digital Flagship Store</li>
+            <li>Địa chỉ: Thành phố Hồ Chí Minh, Việt Nam</li>
             <li>Hotline: 0912 345 678</li>
-            <li>Email: contact@delamour.vn</li>
-            <li>Flagship Store: Paris • Hà Nội • TP.HCM</li>
-            <li>Giờ mở cửa: 08:00 – 22:00 hằng ngày</li>
+            <li>Email: contact@delamour.com</li>
           </ul>
         </div>
       </div>
 
       <div class="pt-8 text-center text-xs text-brand-sand/50 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p>&copy; 2026 De L'amour Paris. All rights reserved.</p>
+        <p>&copy; 2026 De L'amour Perfume. All rights reserved.</p>
         <p class="text-[11px]">Crafted with love for your soul &bull; The Art of Self-Love</p>
       </div>
     </div>
@@ -715,7 +781,7 @@
             Lời chúc viết tay lên thiệp (Tùy chọn):
           </label>
           <input type="text" id="giftingbox-message" maxlength="120" placeholder="VD: Chúc em sinh nhật vui vẻ & luôn rạng rỡ!" class="w-full text-xs px-3.5 py-2.5 rounded-lg border border-brand-sand focus:border-brand-wine focus:ring-1 focus:ring-brand-wine outline-hidden bg-brand-cream/30">
-          <span class="text-[10px] text-brand-muted mt-1 block">De L'amour sẽ nắn nót viết tay lời chúc này vào tấm thiệp bên trong hộp quà cho bạn.</span>
+          <span class="text-[10px] text-brand-muted mt-1 block">De L'amour sẽ nắn nót viết tay lời chúc này vào tấm thiệp bên trong hộp quà cho bạn. Lưu ý: Đơn hàng gói quà yêu cầu thanh toán trước và không hỗ trợ đổi trả.</span>
         </div>
       </div>
 

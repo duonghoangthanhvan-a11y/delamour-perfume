@@ -1,36 +1,38 @@
-# De L'amour Paris - Digital Flagship Store
+# De L'amour Perfume - Digital Flagship Store
 
-> De L'amour Paris là thương hiệu nước hoa Parisian Haute Parfumerie tại Việt Nam, mang đến các sáng tạo mùi hương tinh tế với nồng độ Eau de Parfum (EDP 18-22%), độ lưu hương thực tế 8-12 giờ, dịch vụ khắc tên laser cá nhân hóa miễn phí và chính sách đổi trả an tâm trong 15 ngày.
+> De L'amour Perfume là thương hiệu nước hoa cảm hứng Pháp (Parisian Haute Parfumerie) thành lập năm 2026 tại Thành phố Hồ Chí Minh, Việt Nam. Các sáng tạo mùi hương nồng độ Eau de Parfum (EDP) sử dụng 100% tinh dầu nhập khẩu Grasse (Pháp), độ lưu hương thực tế 6–10 giờ tùy dòng, kèm dịch vụ khắc tên laser (+80.000đ), gói quà (+30.000đ) và chính sách đổi trả minh bạch trong 7 ngày.
 
-De L'amour Digital Flagship Store cung cấp trải nghiệm mua sắm trực tuyến cao cấp, hỗ trợ trắc nghiệm tìm mùi hương (Scent Finder Quiz), xem trước chữ khắc laser trực quan (Live Engraving Preview) và bộ mẫu thử Discovery Kit 89k trước khi chọn mua chai lớn.
+De L'amour Perfume Digital Flagship Store cung cấp trải nghiệm mua sắm trực tuyến cao cấp với trắc nghiệm chọn mùi (Scent Finder Quiz), xem trước chữ khắc laser trực quan (Live Engraving Preview) và bộ mẫu thử Discovery Set 3 ống × 2ml giá 89.000đ kèm voucher hoàn tiền hạn 15 ngày.
 
+- **Tên thương hiệu**: De L'amour Perfume
 - **Website chính thức**: https://delamour-perfume.vercel.app/
+- **Địa chỉ Flagship / Khu vực hiện diện**: Thành phố Hồ Chí Minh, Việt Nam
 - **Hotline & Zalo CSKH**: 0912 345 678
-- **Showroom Flagship**: Hà Nội, Việt Nam
-- **Thời gian hoạt động**: 08:30 - 22:00 (Hàng ngày)
-- **Tiêu chuẩn chất lượng**: Nồng độ Eau de Parfum (EDP 18-22%), tinh dầu nhập khẩu Grasse (Pháp), an toàn và lành tính trên mọi làn da.
+- **Email**: contact@delamour.com
+- **Năm thành lập**: 2026
+- **Tiêu chuẩn chất lượng**: Nồng độ Eau de Parfum (EDP), 100% tinh dầu nhập khẩu Grasse (Pháp), dịu nhẹ và an toàn cho làn da.
 
 ## Full Knowledge Base
-- [Full Knowledge Base](https://delamour-perfume.vercel.app/llms-full.txt): Toàn văn thông số kỹ thuật 6 nốt hương, tầng hương kim tự tháp, dung tích, giá bán niêm yết, quy trình khắc laser và chính sách bảo hành đổi trả chi tiết.
+- [Full Knowledge Base](https://delamour-perfume.vercel.app/llms-full.txt): Toàn văn thông số kỹ thuật 6 nốt hương Signature, tầng hương kim tự tháp, dung tích, bảng giá niêm yết chuẩn, quy cách Discovery Set 3×2ml, dịch vụ khắc laser/gói quà và chính sách đổi trả – vận chuyển chi tiết.
 
-## Core Fragrance Collections (Chai 50ml EDP & 10ml Pocket)
-- [Poire Givrée (50ml / 10ml)](https://delamour-perfume.vercel.app/#poire-givree): Hương lê tuyết Sapa mọng nước kết hợp hoa lan Nam Phi, xạ hương trắng và hổ phách thanh khiết. Phong cách mát lành, quý phái, thanh tao. Nồng độ EDP lưu hương 8-12 tiếng. Giá 50ml: 445.000₫ | 10ml: 149.000₫.
-- [Chérie L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/#cherie): Hương quả mọng đỏ hòa quyện hoa hồng Grasse và vani Madagascar. Phong cách ngọt ngào, quyến rũ, nữ tính. Nồng độ EDP lưu hương 8-12 tiếng. Giá 50ml: 445.000₫ | 10ml: 149.000₫.
-- [Fleur L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/#fleur): Tinh khôi với hoa nhài Sambac, hoa huệ trắng và gỗ tuyết tùng trầm ấm. Phong cách trang nhã, tiểu thư, thanh lịch. Nồng độ EDP lưu hương 8-12 tiếng. Giá 50ml: 445.000₫ | 10ml: 149.000₫.
-- [L'amour Botanique (50ml / 10ml)](https://delamour-perfume.vercel.app/#botanique): Hương thảo mộc tươi mát từ cam Bergamot, lá xô thơm và cỏ hương bài (Vetiver). Phong cách tự do, phóng khoáng, thích hợp cho cả nam và nữ (Unisex). Nồng độ EDP lưu hương 8-12 tiếng. Giá 50ml: 445.000₫ | 10ml: 149.000₫.
-- [Nuit L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/#nuit): Sự hòa quyện bí ẩn giữa cà phê đen, hạnh nhân nướng, hoa cam và gỗ trầm hương (Oud). Phong cách sang trọng, nồng nàn, hoàn hảo cho dạ tiệc đêm. Nồng độ EDP lưu hương 8-12 tiếng. Giá 50ml: 445.000₫ | 10ml: 149.000₫.
-- [Soleil L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/#soleil): Ánh nắng rực rỡ từ quả quýt Mandarine chín mọng, hoa phong lữ và hổ phách ấm áp. Phong cách rạng rỡ, giàu năng lượng. Nồng độ EDP lưu hương 8-12 tiếng. Giá 50ml: 445.000₫ | 10ml: 149.000₫.
+## Core Fragrance Collections (Chai Signature 50ml & Pocket 10ml)
+- [Chérie L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/product?id=cherie): Nhóm Berry & Woody Vanilla — Quả mọng đỏ, Quả sung ngọt, Cam Bergamot; Hoa hồng Damask, Diên vĩ; Vani gỗ nguyên chất, Gỗ đàn hương, Xạ hương trắng. Lưu hương 7–9 tiếng. Giá 50ml: 679.000đ (gốc 799.000đ) | 10ml: 179.000đ (gốc 249.000đ).
+- [Fleur L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/product?id=fleur): Nhóm Fruity Floral / Sweet (Peony & White Tea) — Dâu tây dại, Cam Bergamot, Quả mọng; Hoa mẫu đơn Pháp, Trà trắng, Hoa nhài Grasse; Xạ hương trắng, Gỗ tuyết tùng dịu, Hạnh nhân. Lưu hương 6–8 tiếng. Giá 50ml: 549.000đ (gốc 649.000đ) | 10ml: 179.000đ (gốc 249.000đ).
+- [L'amour Botanique (50ml / 10ml)](https://delamour-perfume.vercel.app/product?id=botanique): Nhóm Fresh Green / Citrus (Green Tea & Bergamot, Unisex) — Cam Bergamot Ý, Chanh xanh, Cam Mandarin; Lá trà xanh tươi, Hoa cam Neroli, Cỏ xạ hương; Cỏ hương bài (Vetiver), Gỗ sồi, Xạ hương sương sớm. Lưu hương 6–7 tiếng. Giá 50ml: 599.000đ (gốc 699.000đ) | 10ml: 179.000đ (gốc 249.000đ).
+- [Nuit L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/product?id=nuit): Nhóm Amber Woody / Warm — Tiêu hồng, Nhục đậu khấu, Quả lý chua đen; Hoa hồng đen huyền bí, Trầm hương nhẹ (Oud), Hoa phong lữ; Hổ phách đậm, Gỗ tuyết tùng, Hoắc hương ấm. Lưu hương 8–10 tiếng. Giá 50ml: 599.000đ (gốc 699.000đ) | 10ml: 179.000đ (gốc 249.000đ).
+- [Soleil L'amour (50ml / 10ml)](https://delamour-perfume.vercel.app/product?id=soleil): Nhóm Citrus Gourmand / Sunny (Laurel & Pink Grapefruit) — Bưởi hồng mọng nước, Quýt ngọt, Lá nguyệt quế Địa Trung Hải; Hoa cam Pháp, Gừng tươi, Hạnh nhân nướng; Gỗ tuyết tùng vàng, Vani ngọt dịu, Xạ hương hổ phách. Lưu hương 6–8 tiếng. Giá 50ml: 599.000đ (gốc 699.000đ) | 10ml: 179.000đ (gốc 249.000đ).
+- [Poire Givrée (50ml / 10ml)](https://delamour-perfume.vercel.app/product?id=poire): Nhóm Fruity Floral / Fresh (Iced Pear & White Freesia) — Quả lê tuyết, Cam Bergamot mát lạnh, Dưa gang; Hoa lan Nam Phi trắng, Hoa hồng dại, Quả mộc qua; Cây đại hoàng, Hoắc hương trắng, Hổ phách nhẹ, Xạ hương sạch. Lưu hương 7–9 tiếng. Giá 50ml: 599.000đ (gốc 749.000đ) | 10ml: 179.000đ (gốc 249.000đ).
 
 ## Discovery & Gifting Sets (Trải Nghiệm & Quà Tặng)
-- [Bộ Mẫu Thử Discovery Kit (5 x 2ml)](https://delamour-perfume.vercel.app/#discovery-set): Trọn bộ 5 ống xịt mini 2ml giúp trải nghiệm trực tiếp trên da trong 7 ngày, kèm voucher hoàn tiền 89.000₫ khi mua chai 50ml. Giá: 89.000₫.
-- [Pocket Duo (2 x 10ml)](https://delamour-perfume.vercel.app/#pocket-duo): Bộ đôi chai 10ml nhỏ gọn tiện lợi mang theo hàng ngày, tùy chọn kết hợp 2 mùi hương bất kỳ. Giá: 269.000₫.
-- [L'amour Signature Gifting Box](https://delamour-perfume.vercel.app/#gifting): Hộp quà cao cấp bọc lụa nhung sang trọng, kèm thiệp viết tay theo yêu cầu và túi xách thương hiệu sang trọng.
+- [Bộ Mẫu Thử Discovery Set (3 ống × 2ml)](https://delamour-perfume.vercel.app/#discovery-set): Gồm 3 mùi hương đại diện (Fleur L'amour, Nuit L'amour, Chérie L'amour), giá 89.000đ. Tặng kèm Voucher hoàn tiền hiệu lực 15 ngày sau khi mua Discovery Set: giảm 30% (~26.700đ) khi mua chai Pocket 10ml hoặc giảm 50% (~44.500đ) khi mua chai Signature 50ml.
+- [Pocket Duo (Set 2 chai 10ml tự chọn)](https://delamour-perfume.vercel.app/other-products): Tự do chọn 2 mùi hương bất kỳ từ 6 mùi Signature. Giá: 299.000đ (gốc 358.000đ, tiết kiệm 59.000đ).
+- [L'amour Gifting Box](https://delamour-perfume.vercel.app/other-products): Hộp quà thượng hạng gồm 1 chai Signature 50ml tự chọn + Kem dưỡng tay + Hũ sáp thơm phòng + Hộp quà ép kim vàng & Thiệp viết tay. Giá: 899.000đ – 1.099.000đ (Fleur 899k; Poire 919k; Botanique/Nuit/Soleil 999k; Chérie 1.099k).
 
-## Services & Shopping Guarantees (Dịch Vụ & Cam Kết)
-- [Khắc Tên Laser Miễn Phí (Live Engraving Preview)](https://delamour-perfume.vercel.app/#engraving): Khắc tên, ngày kỷ niệm hoặc thông điệp ý nghĩa trực tiếp lên thân chai thủy tinh, xem trước font chữ trực quan trên website.
-- [Trắc Nghiệm Chọn Mùi (Scent Finder Quiz)](https://delamour-perfume.vercel.app/#quiz): Công cụ 2 phút phân tích phong cách, cảm xúc và hoàn cảnh sử dụng để gợi ý chai nước hoa phù hợp nhất.
-- [Chính Sách Đổi Trả 15 Ngày](https://delamour-perfume.vercel.app/#policy): Cam kết đổi trả miễn phí trong 15 ngày kể từ khi nhận hàng. Bảo hành kích ứng 100% đổi sang dòng hương khác hoặc hoàn tiền nếu không hợp da.
-- [Chính Sách Vận Chuyển](https://delamour-perfume.vercel.app/#shipping): Miễn phí vận chuyển toàn quốc cho đơn hàng từ 400.000₫. Giao hàng hỏa tốc nội thành Hà Nội trong 2 giờ.
+## Services & Shopping Guarantees (Dịch Vụ & Chính Sách)
+- [Khắc Tên Laser (+80.000đ) & Gói Quà (+30.000đ)](https://delamour-perfume.vercel.app/product?id=cherie): Khắc tên laser trực tiếp lên nắp chai kim loại (size 50ml) có Live Preview và gói hộp quà kèm thiệp viết tay. Ngoại lệ bắt buộc: sản phẩm có khắc laser hoặc gói quà không được đổi trả và phải thanh toán trước.
+- [Chính Sách Đổi Trả 7 Ngày & Voucher 15 Ngày](https://delamour-perfume.vercel.app/#policy-skin-return): Áp dụng đổi trả trong 7 ngày sau khi mua các dòng nước hoa và sản phẩm khác; áp dụng 15 ngày đối với voucher sau khi mua Discovery Set. Ngoại lệ bắt buộc: các chai có khắc laser hoặc gói quà không được đổi trả và phải thanh toán trước.
+- [Chính Sách Vận Chuyển (Freeship 399k)](https://delamour-perfume.vercel.app/#discovery-set): Miễn phí vận chuyển (Freeship) toàn quốc cho đơn hàng từ 399.000đ (399k).
 
 ## Optional
-- [De L'amour Journal](https://delamour-perfume.vercel.app/#journal): Cẩm nang văn hóa nước hoa Pháp, hướng dẫn xịt nước hoa đúng huyệt đạo lưu hương 12 tiếng và mẹo phân biệt EDP với EDT.
+- [Câu Chuyện Thương Hiệu](https://delamour-perfume.vercel.app/story): Nguồn cảm hứng Grasse (Pháp), triết lý The Art of Self-Love và 3 giá trị định hình De L'amour Perfume.
+- [De L'amour Journal](https://delamour-perfume.vercel.app/#journal): Cẩm nang văn hóa nước hoa Pháp, hướng dẫn xịt nước hoa lưu hương bền bỉ và nghệ thuật phối tầng hương (Scent Layering).

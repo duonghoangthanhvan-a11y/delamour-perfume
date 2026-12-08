@@ -1,7 +1,7 @@
 {
   "name": "delamour-flagship-store",
   "version": "1.0.0",
-  "description": "De L'amour - Parisian Haute Parfumerie Digital Flagship Store",
+  "description": "De L'amour Perfume - Parisian Haute Parfumerie Digital Flagship Store",
   "main": "index.html",
   "scripts": {
     "start": "serve ."
@@ -12,6 +12,6 @@
     "parisian",
     "delamour"
   ],
-  "author": "De L'amour Paris",
+  "author": "De L'amour Perfume",
   "license": "MIT"
 }
